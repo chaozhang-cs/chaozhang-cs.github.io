@@ -86,6 +86,7 @@ Service
   * SIGMOD Demo: 2027
   * VLDB: 2027, 2026, 2025, 2024, 2023  
   * VLDB Demo: 2026
+  * KDD: 2027 (D&B)
   * ICDE: 2026
   * EDBT: 2027
   * EDBT Demo: 2027
