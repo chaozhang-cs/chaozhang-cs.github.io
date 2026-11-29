@@ -10,7 +10,8 @@ redirect_from:
   - /about.html
 ---
 **Junior Professor Chair**\
-CNRS LIRIS\
+*Chair for Generative AI and Heterogeneous Data (ANR-funded)*\
+[CNRS LIRIS](https://liris.cnrs.fr/en/member-page/chao-zhang)\
 Department of Computer Science\
 Université Lyon 1\
 Lyon, France
@@ -22,30 +23,22 @@ Waterloo, Canada
 
 About me
 ------
-I am a Junior Professor Chair in the Department of Computer Science at Université Lyon 1, where I lead the Chair for Generative AI and Heterogeneous Data funded by Agence Nationale de la Recherche (ANR). 
-I am affiliated with [CNRS LIRIS](https://liris.cnrs.fr/en/member-page/chao-zhang) and am a member of the Thematic Institute for Artificial Intelligence at Université de Lyon.
-I am also an Adjunct Assistant Professor at the University of Waterloo.
+
+My research lies at the intersection of data systems and generative and agentic AI. I investigate how data systems should organize and retrieve the information that AI agents need for reasoning and action, and how AI can turn high-level analytical goals into coordinated, efficient computations across data sources and tools.
 
 <!-- Previously, I was a postdoctoral researcher in the Data Systems Group at the University of Waterloo, where I worked with [Renée J. Miller](https://rjmillerlab.github.io/) and [Tamer Özsu](https://cs.uwaterloo.ca/~tozsu/). 
 Prior to that, I was a postdoc at Université Lyon 1, working with [Angela Bonifati](https://perso.liris.cnrs.fr/angela.bonifati/). 
 I earned my PhD in Computer Science at CNRS LIMOS, Université Clermont Auvergne, advised by [Farouk Toumani](https://scholar.google.com/citations?user=0gPsmccAAAAJ&hl=en). I also worked closely with Inria and Oracle Labs (Zurich). -->
 
 
-
 <!-- I work on Data Systems. My recent focus is on Data Systems and AI. My interests include the following:
 * Query Processing: heterogeneous and multimodal data; natural language queries; multi agents; indexing methods; graph queries; OLAP; stream processing.
 * Data Lakes: data discovery; vector and semantic search; metadata management; data integration; open lakehouse and AI. -->
 
-<span style="color:red">~~Seeking highly motivated PhD students for Fall 2027 and Postdoctoral Researchers in Data Systems and AI. Please email me your CV and a statement of your research interests; Postdoc applicants should also include three representative papers.~~</span>
+<!-- <span style="color:red">~~Seeking highly motivated PhD students for Fall 2027 and Postdoctoral Researchers in Data Systems and AI. Please email me your CV and a statement of your research interests; Postdoc applicants should also include three representative papers.~~</span> -->
 
 Students are encouraged to read Renée J. Miller’s [writing tips](https://rjmillerlab.github.io/writing/) on preparing Computer Science papers.
 
-
-Research
-------
-* **Data Systems for AI** — query processing, indexing methods, and data infrastructure for foundation models and agents.
-* **AI for Data Systems** — natural-language interfaces, agents, and AI-powered data processing.
-* **Data Lakes & Multimodal Data** — discovery, semantic/vector search, metadata, and integration.
 
 News
 ------
