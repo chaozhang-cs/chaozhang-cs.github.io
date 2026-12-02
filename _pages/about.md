@@ -102,6 +102,7 @@ SIGMOD 2027.
 
 * AMMME: A Multimodal Benchmark for Asset-Management Reasoning across Financial, Physical, and Digital Assets.\
 *Yunshun Zhong, Dingying Liu, Haibo Wang, Wei Pang, Tianen Jiang, Yuheng Liu, Hao Xu, Jenny Bian, Zhenbin An, __Chao Zhang__, Xiangru Jian.*\
+AAAI 2027.
 
 * Distribution-Aware Exploration for Adaptive HNSW Search.\
 *__Chao Zhang__, Renée J. Miller.*\
