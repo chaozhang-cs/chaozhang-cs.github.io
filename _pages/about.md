@@ -72,6 +72,7 @@ Service
 * Chairs:
   * ICDE 2027 Senior Program Committee
   * EDBT 2027 Workshop Proceedings Chair
+  * DASFAA 2027 Area Chair
   * VLDB 2026 Web Chair
 * Program Committee Member:
   * SIGMOD: 2028, 2027 (LLFR PC), 2025, 2024, 2022
@@ -98,6 +99,9 @@ DBLP: [Chao Zhang 0045](https://dblp.org/pid/94/3019-45.html)
 * RA-SQL: Relational Algebra as Deterministic Chain-of-Thought for Natural Language to SQL.\
 *Xiangru Jian, Wei Pang, __Chao Zhang__, Xi He, Tamer Özsu.*\
 SIGMOD 2027.
+
+* AMMME: A Multimodal Benchmark for Asset-Management Reasoning across Financial, Physical, and Digital Assets.\
+*Yunshun Zhong, Dingying Liu, Haibo Wang, Wei Pang, Tianen Jiang, Yuheng Liu, Hao Xu, Jenny Bian, Zhenbin An, __Chao Zhang__, Xiangru Jian.*\
 
 * Distribution-Aware Exploration for Adaptive HNSW Search.\
 *__Chao Zhang__, Renée J. Miller.*\
